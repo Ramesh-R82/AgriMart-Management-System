@@ -1,0 +1,101 @@
+/* ===================================
+========= register page  */
+.form-container {
+  margin-top: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 70vh;
+  flex-direction: column;
+  background: radial-gradient(circle at top, #d7f3e7 0%, #fbfff8 52%, #f8fafb 100%);
+  padding: 40px 0;
+}
+
+.form-container form {
+  box-shadow: 0 25px 60px rgba(10, 42, 30, 0.12);
+  padding: 35px 30px;
+  background-color: rgba(255, 255, 255, 0.96);
+  border-radius: 22px;
+  width: min(100%, 430px);
+}
+
+.form-container form .title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 800;
+  font-family: "Playfair Display", serif;
+  color: #15472c;
+  letter-spacing: 1px;
+  font-size: 1.8rem;
+}
+
+.form-container form input {
+  width: 100%;
+  border: 1px solid rgba(21, 71, 44, 0.16);
+  border-radius: 14px;
+  padding: 14px 16px;
+  background-color: #fbfdfa;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.form-container form input:focus {
+  outline: none;
+  border-color: #2a8b56;
+  box-shadow: 0 0 0 4px rgba(42, 139, 86, 0.14);
+}
+
+.form-container form button {
+  border: none;
+  border-radius: 12px;
+  background-image: linear-gradient(135deg, #1d7f4d 0%, #55c88c 100%);
+  color: white;
+  width: 100%;
+  padding: 13px 0;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+  cursor: pointer;
+}
+
+.form-container form button:hover {
+  transform: translateY(-1px);
+  opacity: 0.95;
+}
+
+.forgot-btn {
+  background: transparent !important;
+  border: 1px solid rgba(21, 71, 44, 0.18) !important;
+  color: #174b2d !important;
+  width: 100%;
+}
+
+.forgot-btn:hover {
+  background: rgba(21, 71, 44, 0.08) !important;
+  color: #0f3a26 !important;
+}
+
+.password-field-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.password-field-wrapper input {
+  padding-right: 16px;
+}
+
+.password-toggle {
+  align-self: flex-end;
+  border: none;
+  background: transparent;
+  color: #216b43;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 0.95rem;
+  padding: 0;
+}
+
+.password-toggle:hover {
+  color: #124527;
+}
